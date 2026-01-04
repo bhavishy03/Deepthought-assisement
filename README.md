@@ -32,6 +32,7 @@ The goal of this assignment is to demonstrate:
 ---
 
 ## Project Structure
+```
 src/
 ├─ components/
 │ └─ AssetContainer.jsx
@@ -39,10 +40,7 @@ src/
 │ └─ data.json
 ├─ App.jsx
 └─ main.jsx
-
----
-
-
+```
 ---
 
 ## How It Works
@@ -55,6 +53,14 @@ src/
 
 ## How to Run
 1. Clone the repository
+ ```
+   https://github.com/bhavishy03/Deepthought-assisement
+```
 2. Install dependencies  
    ```bash
    npm install
+   ```
+3. Start the development server
+```
+   npm run dev
+```
